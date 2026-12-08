@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+brain_mri/
+artifacts/*.keras
+artifacts/*.h5
+*.log
